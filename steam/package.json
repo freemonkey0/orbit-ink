@@ -1,0 +1,9 @@
+{
+  "name": "orbit-ink-steam",
+  "private": true,
+  "scripts": {
+    "start": "electron ../release/steam",
+    "smoke": "PORT_TEST=1 electron ../release/steam"
+  },
+  "devDependencies": {"electron": "45.7.0"}
+}

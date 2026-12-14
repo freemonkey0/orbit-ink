@@ -26,3 +26,7 @@ worker/src/hangar.bundle.js
 
 # Local Wrangler dev vars
 .dev.vars
+
+/release/
+/wechat/project.private.config.json
+/steam/steam_appid.txt

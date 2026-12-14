@@ -1,5 +1,7 @@
 # Orbit Ink
 
+[Platform builds](shared/README.md) · Web, Electron and the offline WeChat edition share the flight engine and hull geometry.
+
 **Draw a spaceship. Fly it from the Sun to the Virgo Cluster — in real time, in a shared sky.**
 
 [**▶ Play in your browser**](https://freemonkey0.github.io/orbit-ink/) · [中文](README.zh.md)

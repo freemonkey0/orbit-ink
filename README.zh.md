@@ -1,5 +1,7 @@
 # 星际手稿 · Orbit Ink
 
+[微信、桌面与网页构建说明](shared/README.md) · 三端共用飞行规则与船体计算。微信为离线触控版，桌面端使用本地机库。
+
 **画一艘飞船，从太阳飞往室女座星系团 —— 按真实时间，在同一片星空里。**
 
 [**▶ 在浏览器里直接玩**](https://freemonkey0.github.io/orbit-ink/) · [English](README.md)

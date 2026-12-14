@@ -1,0 +1,7 @@
+{
+  "appid": "touristappid",
+  "projectname": "orbit-ink-wechat",
+  "compileType": "game",
+  "setting": {"es6": true,"minified": true},
+  "packOptions": {"ignore":[{"type":"file","value":"build.mjs"}]}
+}

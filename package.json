@@ -20,7 +20,15 @@
     "worker:dev": "npx --yes wrangler@4.171.0 dev --local --port 8799",
     "worker:assets": "node worker/build-assets.mjs",
     "worker:deploy": "npx --yes wrangler@4.171.0 deploy",
-    "test:hull": "node scripts/hull-test.mjs"
+    "test:hull": "node scripts/hull-test.mjs",
+    "setup:ports": "npm ci --prefix steam --no-audit --no-fund",
+    "wechat": "node wechat/build.mjs",
+    "steam": "node steam/build.mjs",
+    "web": "node web/build.mjs",
+    "build:all": "npm run wechat && npm run web && npm run steam",
+    "test:wechat": "npm run wechat && node scripts/test-wechat.mjs",
+    "test:steam": "npm --prefix steam run smoke",
+    "dev:steam": "npm --prefix steam start"
   },
   "author": "FreemonkeyQ",
   "homepage": "https://freemonkey0.github.io/orbit-ink/",
