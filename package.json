@@ -23,13 +23,13 @@
     "test:hull": "node scripts/hull-test.mjs"
   },
   "author": "FreemonkeyQ",
-  "homepage": "https://freemonkeyq.github.io/orbit-ink/",
+  "homepage": "https://freemonkey0.github.io/orbit-ink/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/FreemonkeyQ/orbit-ink.git"
+    "url": "git+https://github.com/freemonkey0/orbit-ink.git"
   },
   "bugs": {
-    "url": "https://github.com/FreemonkeyQ/orbit-ink/issues"
+    "url": "https://github.com/freemonkey0/orbit-ink/issues"
   },
   "keywords": [
     "game",

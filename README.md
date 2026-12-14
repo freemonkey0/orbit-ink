@@ -2,9 +2,9 @@
 
 **Draw a spaceship. Fly it from the Sun to the Virgo Cluster — in real time, in a shared sky.**
 
-[**▶ Play in your browser**](https://freemonkeyq.github.io/orbit-ink/) · [中文](README.zh.md)
+[**▶ Play in your browser**](https://freemonkey0.github.io/orbit-ink/) · [中文](README.zh.md)
 
-[![CI](https://github.com/FreemonkeyQ/orbit-ink/actions/workflows/ci.yml/badge.svg)](https://github.com/FreemonkeyQ/orbit-ink/actions/workflows/ci.yml)
+[![CI](https://github.com/freemonkey0/orbit-ink/actions/workflows/ci.yml/badge.svg)](https://github.com/freemonkey0/orbit-ink/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ![Orbit Ink — draw a ship, launch it, watch the sky stream past](docs/orbit-ink-demo.gif)
@@ -36,7 +36,7 @@ takes roughly **3 days**. Come back tomorrow and your ship has moved.
 
 ## Play
 
-**Instantly:** open the [live demo](https://freemonkeyq.github.io/orbit-ink/). No install. You get
+**Instantly:** open the [live demo](https://freemonkey0.github.io/orbit-ink/). No install. You get
 a local practice hangar stored in your browser.
 
 **With friends:** run the server and share the invite link on your LAN.

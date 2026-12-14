@@ -2,9 +2,9 @@
 
 **画一艘飞船，从太阳飞往室女座星系团 —— 按真实时间，在同一片星空里。**
 
-[**▶ 在浏览器里直接玩**](https://freemonkeyq.github.io/orbit-ink/) · [English](README.md)
+[**▶ 在浏览器里直接玩**](https://freemonkey0.github.io/orbit-ink/) · [English](README.md)
 
-[![CI](https://github.com/FreemonkeyQ/orbit-ink/actions/workflows/ci.yml/badge.svg)](https://github.com/FreemonkeyQ/orbit-ink/actions/workflows/ci.yml)
+[![CI](https://github.com/freemonkey0/orbit-ink/actions/workflows/ci.yml/badge.svg)](https://github.com/freemonkey0/orbit-ink/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ![Orbit Ink — 画船、发射、星空流动](docs/orbit-ink-demo.gif)
@@ -29,7 +29,7 @@
 
 ## 怎么玩
 
-**立刻体验：** 打开[线上演示](https://freemonkeyq.github.io/orbit-ink/)，无需安装。你会得到一个
+**立刻体验：** 打开[线上演示](https://freemonkey0.github.io/orbit-ink/)，无需安装。你会得到一个
 存在浏览器里的本地练习机库。
 
 **和朋友一起：** 运行服务，把邀请链接发到局域网。
